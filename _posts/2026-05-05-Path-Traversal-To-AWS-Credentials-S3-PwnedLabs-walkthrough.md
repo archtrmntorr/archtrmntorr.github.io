@@ -16,6 +16,8 @@ image :
 **Category:** Web Security / Cloud Security<br>
 **Techniques:** Path Traversal, AWS Credential Theft, S3 Enumeration<br>
 
+> Writeup is modified with AI to sound better and avoid gramatical(`grammatical`) mistake .
+
 <img src="https://lh3.googleusercontent.com/d/1n29LACsFLA-LLRsCTm17LxfPqD51qcOw" alt=""><br>
 
 ---
