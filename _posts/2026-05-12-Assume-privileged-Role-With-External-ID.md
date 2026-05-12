@@ -399,6 +399,7 @@ Key finding: Default version is **v4**.
 aws iam get-policy-version --policy-arn arn:aws:iam::427648302155:policy/ExtPolicyTest --version-id v4
 ```
 
+
 ```json
 {
     "Statement": [
@@ -662,9 +663,6 @@ aws secretsmanager get-secret-value --secret-id billing/hl-default-payment --pro
     }"
 }
 ```
-
-
-<img src="" alt="">
 
 ---------
 
