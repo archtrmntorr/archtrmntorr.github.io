@@ -1,7 +1,7 @@
 ---
 title: "Pwned Labs : Access Secrets with S3 bucket Versioning"
 description: "Pwned Labs : Access Secrets with S3 bucket Versioning"
-date: 2026-05-06
+date: 2026-05-12
 categories: [Walkthrough]
 tags: [Pwned-Labs,Cloud,Access Secrets with S3 bucket Versioning,AWS,ACRTP]
 image :
@@ -699,40 +699,4 @@ aws s3api list-object-versions --bucket <bucket-name>
 I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
