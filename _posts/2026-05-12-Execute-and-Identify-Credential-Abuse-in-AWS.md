@@ -10,7 +10,7 @@ image :
 
 ### **Execute and Identify Credential Abuse in AWS - Full Detailed Walkthrough**
 
-**Platform:** PwnedLabs  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 **Lab:** Execute and Identify Credential Abuse in AWS  
 **Attacker Machine:** Kali Linux  
 **Working Directory:** `~/Desktop/PwnedLabs/Execute-and-identify-Credential-Abuse-in-AWs`

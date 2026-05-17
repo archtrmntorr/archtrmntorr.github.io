@@ -11,13 +11,15 @@ image :
 # 🔐 Breach in the Cloud — PwnedLabs Full Walkthrough
 
 > **Platform:** PwnedLabs  
-> **Lab:** Breach in the Cloud (Intro Lab)  
+> **Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 > **Difficulty:** Beginner  
 > **Category:** AWS Cloud Security / Purple Teaming  
 > **AWS Account ID:** `107513503799`  
 > **Compromised User:** `temp-user`  
 > **Access Key ID:** `AKIARSCCN4A3WD**********`  
 > **Secret Access Key:** `Wv7hFnshIshgrDKF************`
+
+**Lab link:** [Breach in the Cloud](https://pwnedlabs.io/labs/breach-in-the-cloud)
 
 ---
 

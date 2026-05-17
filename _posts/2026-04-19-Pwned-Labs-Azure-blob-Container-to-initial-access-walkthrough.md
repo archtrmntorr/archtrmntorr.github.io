@@ -11,7 +11,7 @@ image :
 
 ## Azure Blob Container to Initial Access — Detailed Walkthrough
 
-**Platform:** PwnedLabs  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 **Category:** Cloud Security / Azure  
 **Objective:** Enumerate a publicly exposed Azure Blob Storage container, discover sensitive files, extract hardcoded credentials, and achieve initial access.
 

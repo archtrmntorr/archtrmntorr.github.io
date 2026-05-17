@@ -11,7 +11,8 @@ image :
 
 ## PwnedLabs — SSRF to Pwned | Full Walkthrough
 
-**Platform:** [PwnedLabs](https://pwnedlabs.io/labs/ssrf-to-pwned)  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
+**Lab Link** [PwnedLabs](https://pwnedlabs.io/labs/ssrf-to-pwned)  
 **Difficulty:** Beginner/Intermediate  
 **Category:** Cloud Security | AWS | SSRF | IAM Credential Abuse  
 **Tools Used:** Browser, AWS CLI (Kali Linux)  

@@ -10,7 +10,8 @@ image :
 
 
 ## PwnedLabs :- S3 Bucket Brute Force to Breach
-**Platform:** [pwnedlabs.io](https://pwnedlabs.io/dashboard)<br>
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br>  
+**Lab Link** [pwnedlabs.io](https://pwnedlabs.io/dashboard)<br>
 **Difficulty:** Medium | Category: AWS Cloud Pentesting<br>
 
 > Writeup is modified with AI to sound better and avoid gramatical(`grammatical`) mistake .

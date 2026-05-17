@@ -13,6 +13,8 @@ image :
 ---
 ### 🧭 Objective
 
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
+
 The goal of this lab is to:
 1. Enumerate a target web server to find exposed AWS credentials
 2. Use those credentials to pivot through AWS IAM

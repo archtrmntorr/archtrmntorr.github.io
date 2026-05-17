@@ -9,7 +9,7 @@ image :
 ---
 
 ## Access Secrets with S3 Bucket Versioning :- Full Walkthrough
-**Platform:** PwnedLabs  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 **Lab:** Access Secrets with S3 Bucket Versioning  
 **Difficulty:** Beginner–Intermediate  
 **Focus:** AWS S3 Misconfiguration, Bucket Versioning, Credential Exposure

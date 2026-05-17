@@ -10,7 +10,7 @@ image :
 
 # 🪣 AWS S3 Enumeration Basics : Full Walkthrough
 
-**Platform:** PwnedLabs  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 **Lab:** AWS S3 Enumeration Basics  
 **Difficulty:** Beginner  
 **Category:** Cloud Security / AWS  

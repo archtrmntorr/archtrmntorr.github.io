@@ -11,7 +11,7 @@ image :
 
 ## PwnedLabs : Hunt for Secrets in Git Repos Walkthrough
 
-**Platform:** PwnedLabs (ACRTP Bootcamp)  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br>   
 **Difficulty:** Beginner  
 **Target:** Huge Logistics GitHub Repository  
 **Objective:** Discover leaked credentials hidden in git history, use them to access AWS infrastructure, and retrieve the flag  

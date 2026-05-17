@@ -12,7 +12,7 @@ image :
 
 ### → Path Traversal to AWS Credentials to S3 : Detailed Walkthrough
 
-**Platform:** PwnedLabs <br>
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br>  
 **Category:** Web Security / Cloud Security<br>
 **Techniques:** Path Traversal, AWS Credential Theft, S3 Enumeration<br>
 

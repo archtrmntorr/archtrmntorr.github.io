@@ -14,7 +14,7 @@ image :
 
 ### 🎯 Lab Overview
 
-**Platform:** PwnedLabs  
+**Platform Link:** [https://pwnedlabs.io/](https://pwnedlabs.io/)<br> 
 **Lab:** Leverage Insecure Storage and Backups for Profit  
 **Objective:** Starting as a low-privilege AWS IAM user (`contractor`), escalate access by exploiting insecure S3 storage and backup files to ultimately dump the entire Active Directory credential store of the `huge-logistics.local` domain.
 
