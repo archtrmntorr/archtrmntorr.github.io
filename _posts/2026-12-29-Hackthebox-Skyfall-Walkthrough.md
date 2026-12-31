@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Skyfall Walkthrough"
 description: "Hackthebox Skyfall Walkthrough"
-date: 2025-07-05
+date: 2026-12-29 20:17:36 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Skyfall,Walkthrough,Linux]
 image :
@@ -16,7 +16,7 @@ image :
 - First we save the box to our hosts file as `skyfall.htb` and run the nmap scan .
 
 ```
-└─$ nmap -sC -sV -p- 10.10.11.254 --min-rate=1000
+â””â”€$ nmap -sC -sV -p- 10.10.11.254 --min-rate=1000
 PORT   STATE SERVICE VERSION
 22/tcp open  ssh     OpenSSH 8.9p1 Ubuntu
 80/tcp open  http    nginx 1.18.0 (Ubuntu)
@@ -45,7 +45,7 @@ jbond@skyfall.htb      askyy@skyfall.htb      btanner@skyfall.htb
 
 ![](/assets/img/skyfall/20240527112019.png)
 
-## <span style="color: DarkSalmon;"><b># Foothold — 403 bypass to MinIO</b></span>
+## <span style="color: DarkSalmon;"><b># Foothold â€” 403 bypass to MinIO</b></span>
 -----
 
 - after trying some common things i notice we can log in as `guest:guest` , just like the site hints . i fire up Burp to look at the traffic , set my scope , and explore the authenticated app . there is a Files upload feature and a bunch of "beta" features we can't reach yet .
@@ -85,7 +85,7 @@ python3 poc.py prd23-s3-backend.skyfall.htb --raw
 "MINIO_ROOT_PASSWORD": "GkpjkmiVmpFuL2d3oRx0",
 ```
 
-## <span style="color: DarkSalmon;"><b># Getting a user — Vault SSH OTP</b></span>
+## <span style="color: DarkSalmon;"><b># Getting a user â€” Vault SSH OTP</b></span>
 -----
 
 - i grab the MinIO client `mc` , add the backend as an alias with those credentials , and connect .
@@ -117,7 +117,7 @@ export VAULT_TOKEN="hvs.CAESIJ...<redacted vault token>..."
 
 ![](/assets/img/skyfall/20240527165137.png)
 
-## <span style="color: DarkSalmon;"><b># Privilege Escalation — vault-unseal debug log</b></span>
+## <span style="color: DarkSalmon;"><b># Privilege Escalation â€” vault-unseal debug log</b></span>
 -----
 
 - as `askyy` i check `sudo -l` and find i can run `/root/vault/vault-unseal` as root .
@@ -150,6 +150,6 @@ askyy@skyfall:~$ cat debug.log
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Alert Walkthrough"
 description: "Hackthebox Alert Walkthrough"
-date: 2025-06-08
+date: 2026-12-08 22:05:33 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Alert,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB]
-└─$ nmap -sC -sV -p- 10.10.11.44 --min-rate=1500
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB]
+â””â”€$ nmap -sC -sV -p- 10.10.11.44 --min-rate=1500
 PORT      STATE    SERVICE VERSION
 22/tcp    open     ssh     OpenSSH 8.2p1 Ubuntu
 80/tcp    open     http    Apache httpd 2.4.41 ((Ubuntu))
@@ -36,7 +36,7 @@ PORT      STATE    SERVICE VERSION
 - i also fuzz for virtual host subdomains and find `statistics.alert.htb` , which sits behind HTTP basic auth (`401`) . that is our eventual target , we just need credentials for it .
 
 ```
-└─$ ffuf -u http://10.10.11.44 -H "Host: FUZZ.alert.htb" -w .../subdomains-top1million-20000.txt -mc all -ac 
+â””â”€$ ffuf -u http://10.10.11.44 -H "Host: FUZZ.alert.htb" -w .../subdomains-top1million-20000.txt -mc all -ac 
 statistics              [Status: 401, Size: 467]
 ```
 
@@ -44,7 +44,7 @@ statistics              [Status: 401, Size: 467]
 
 ![](/assets/img/alert/20250608144500.png)
 
-## <span style="color: DarkSalmon;"><b># Foothold — markdown XSS to file read</b></span>
+## <span style="color: DarkSalmon;"><b># Foothold â€” markdown XSS to file read</b></span>
 -----
 
 - the markdown viewer renders our content without properly sanitising HTML , so it is vulnerable to stored XSS . the "share" link is visited by an admin bot , which means we can run JavaScript in the admin's browser . i craft a markdown file containing a script that uses `XMLHttpRequest` to read a local file on the server and exfiltrate it back to me .
@@ -62,7 +62,7 @@ fetch('http://alert.htb/messages.php?file=/../../../../etc/passwd')
 - with albert's password i can authenticate to `statistics.alert.htb` , and more usefully i can SSH in as `albert` to grab the user flag .
 
 ```
-└─$ ssh albert@10.10.11.44
+â””â”€$ ssh albert@10.10.11.44
 albert@alert:~$ cat user.txt
 ```
 
@@ -96,6 +96,6 @@ rootbash-5.0# cat /root/root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

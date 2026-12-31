@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Shocker Walkthrough"
 description: "Hackthebox Shocker Walkthrough"
-date: 2025-06-15
+date: 2026-12-14 22:33:21 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Shocker,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop]
-└─$ nmap -sC -sV -p- 10.10.10.56 --min-rate=2500
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop]
+â””â”€$ nmap -sC -sV -p- 10.10.10.56 --min-rate=2500
 Nmap scan report for 10.10.10.56
 Host is up (0.25s latency).
 PORT     STATE SERVICE VERSION
@@ -38,8 +38,8 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 - just a `Don't Bug Me!` image and nothing else . no functionality , no links . so i go for directory brute forcing . a normal brute forcing on the root doesn't give much , but the box name is `Shocker` so the obvious thing to check is the `/cgi-bin` directory because that is where CGI scripts live and that is what Shellshock abuses .
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Shocker]
-└─$ feroxbuster --url http://10.10.10.56/cgi-bin -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x .cgi,.pl,.sh -t 60
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Shocker]
+â””â”€$ feroxbuster --url http://10.10.10.56/cgi-bin -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x .cgi,.pl,.sh -t 60
 ```
 
 ![](/assets/img/shocker/20250615074538.png)
@@ -104,6 +104,6 @@ root
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

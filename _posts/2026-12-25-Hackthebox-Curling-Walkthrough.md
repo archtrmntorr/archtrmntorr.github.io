@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Curling Walkthrough"
 description: "Hackthebox Curling Walkthrough"
-date: 2025-06-29
+date: 2026-12-25 22:21:55 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Curling,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Curling]
-└─$ nmap -sC -sV -p- 10.10.10.150 --min-rate=4000
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Curling]
+â””â”€$ nmap -sC -sV -p- 10.10.10.150 --min-rate=4000
 PORT   STATE SERVICE VERSION
 22/tcp open  ssh     OpenSSH 7.6p1 Ubuntu
 80/tcp open  http    Apache httpd 2.4.29 ((Ubuntu))
@@ -115,6 +115,6 @@ floris@curling:~/admin-area$ cat report
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

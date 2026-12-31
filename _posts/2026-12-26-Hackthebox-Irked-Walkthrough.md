@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Irked Walkthrough"
 description: "Hackthebox Irked Walkthrough"
-date: 2025-06-30
+date: 2026-12-26 21:08:42 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Irked,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~]
-└─$ nmap -sC -sV -p- 10.10.10.117 --min-rate=4000
+â”Œâ”€â”€(kaliã‰¿kali)-[~]
+â””â”€$ nmap -sC -sV -p- 10.10.10.117 --min-rate=4000
 PORT      STATE SERVICE VERSION
 22/tcp    open  ssh     OpenSSH 6.7p1 Debian
 80/tcp    open  http    Apache httpd 2.4.10 ((Debian))
@@ -59,7 +59,7 @@ python3 -c 'import pty; pty.spawn("/bin/bash")'
 
 ![](/assets/img/irked/20250630204738.png)
 
-## <span style="color: DarkSalmon;"><b># Lateral Movement — steghide</b></span>
+## <span style="color: DarkSalmon;"><b># Lateral Movement â€” steghide</b></span>
 -----
 
 - as `ircd` i look in the other user's home directory and find `/home/djmardov/Documents/.backup` , which mentions a "steg backup pw" .
@@ -73,17 +73,17 @@ UPupDOWNdownLRlrBAbaSSss
 - that password is clearly meant for steghide . i download the image from the web server (`irked.jpg`) and extract the hidden data using that passphrase , which gives me djmardov's password .
 
 ```
-└─$ steghide extract -sf irked.jpg 
+â””â”€$ steghide extract -sf irked.jpg 
 Enter passphrase: 
 wrote extracted data to "pass.txt".
-└─$ cat pass.txt      
+â””â”€$ cat pass.txt      
 Kab6h+m+bbp2J:HG
 ```
 
 - now i SSH in as `djmardov` and grab the user flag .
 
 ```
-└─$ ssh djmardov@10.10.10.117     
+â””â”€$ ssh djmardov@10.10.10.117     
 djmardov@irked:~$ cat user.txt
 048743a2b143c779e6713ba62eb5ee96
 ```
@@ -116,6 +116,6 @@ root
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

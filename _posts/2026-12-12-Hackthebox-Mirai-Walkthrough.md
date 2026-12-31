@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Mirai Walkthrough"
 description: "Hackthebox Mirai Walkthrough"
-date: 2025-06-12
+date: 2026-12-12 21:47:39 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Mirai,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Mirai]
-└─$ nmap -sC -sV -p- 10.10.10.48 --min-rate=1500
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Mirai]
+â””â”€$ nmap -sC -sV -p- 10.10.10.48 --min-rate=1500
 Nmap scan report for 10.10.10.48
 Host is up (0.24s latency).
 PORT      STATE SERVICE VERSION
@@ -99,6 +99,6 @@ Do you know if there is any way to get them back?
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

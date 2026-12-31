@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Blocky Walkthrough"
 description: "Hackthebox Blocky Walkthrough"
-date: 2025-06-12
+date: 2026-12-13 20:09:58 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Blocky,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Blocky]
-└─$ nmap -sC -sV -p- 10.10.10.37 --min-rate=1500
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Blocky]
+â””â”€$ nmap -sC -sV -p- 10.10.10.37 --min-rate=1500
 PORT      STATE  SERVICE   VERSION
 21/tcp    open   ftp       ProFTPD 1.3.5a
 22/tcp    open   ssh       OpenSSH 7.2p2 Ubuntu 4ubuntu2.2
@@ -93,6 +93,6 @@ root@Blocky:~# cat /root/root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

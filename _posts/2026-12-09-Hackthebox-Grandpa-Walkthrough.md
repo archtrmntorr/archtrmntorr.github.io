@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Grandpa Walkthrough"
 description: "Hackthebox Grandpa Walkthrough"
-date: 2025-06-10
+date: 2026-12-09 20:31:12 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Grandpa,Walkthrough,Windows]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Grandpa]
-└─$ nmap -sC -sV -p- 10.10.10.14 --min-rate=1500     
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Grandpa]
+â””â”€$ nmap -sC -sV -p- 10.10.10.14 --min-rate=1500     
 Starting Nmap 7.95 ( https://nmap.org ) at 2025-06-10 06:10 EDT
 Nmap scan report for 10.10.10.14
 Host is up (0.27s latency).
@@ -102,6 +102,6 @@ C:\Documents and Settings\Administrator\Desktop>type root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Sense Walkthrough"
 description: "Hackthebox Sense Walkthrough"
-date: 2025-06-15
+date: 2026-12-15 19:18:44 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Sense,Walkthrough,FreeBSD,pfSense]
 image :
@@ -72,6 +72,6 @@ d08c32a5d4f8c8b10e76eb51a69f1a86 - root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

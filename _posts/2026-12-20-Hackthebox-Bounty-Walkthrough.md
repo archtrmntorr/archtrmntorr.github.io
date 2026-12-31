@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Bounty Walkthrough"
 description: "Hackthebox Bounty Walkthrough"
-date: 2025-06-26
+date: 2026-12-20 22:14:37 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Bounty,Walkthrough,Windows]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Bounty]
-└─$ nmap -sVC -p- 10.10.10.93 --min-rate=5000      
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Bounty]
+â””â”€$ nmap -sVC -p- 10.10.10.93 --min-rate=5000      
 PORT   STATE SERVICE VERSION
 80/tcp open  http    Microsoft IIS httpd 7.5
 |_http-title: Bounty
@@ -50,7 +50,7 @@ Service Info: OS: Windows
 
 ![](/assets/img/bounty/20250626094055.png)
 
-## <span style="color: DarkSalmon;"><b># Exploitation — web.config RCE</b></span>
+## <span style="color: DarkSalmon;"><b># Exploitation â€” web.config RCE</b></span>
 -----
 
 - the bypass here is uploading a `web.config` file . on IIS a `web.config` can itself contain ASP classic code that gets executed , so even though scripts are filtered , `.config` is allowed through . i craft a `web.config` that runs a powershell one liner to pull down and execute Nishang's `Invoke-PowerShellTcp.ps1` reverse shell .
@@ -135,6 +135,6 @@ C:\Users\Administrator\Desktop>type root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

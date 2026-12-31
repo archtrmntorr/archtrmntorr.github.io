@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox GreenHorn Walkthrough"
 description: "Hackthebox GreenHorn Walkthrough"
-date: 2025-07-07
+date: 2026-12-30 21:52:09 +0530
 categories: [Walkthrough]
 tags: [hackthebox,GreenHorn,Walkthrough,Linux]
 image :
@@ -16,7 +16,7 @@ image :
 - First we start with the nmap scan
 
 ```
-└─$ nmap -sC -sV -p- 10.10.11.25 --min-rate=1000
+â””â”€$ nmap -sC -sV -p- 10.10.11.25 --min-rate=1000
 PORT     STATE SERVICE VERSION
 22/tcp   open  ssh
 80/tcp   open  http
@@ -85,11 +85,11 @@ $ rlwrap nc -nvlp 1234
 - that same password `iloveyou1` was reused for the system user `junior` , so i SSH in as junior and grab the user flag .
 
 ```
-└─$ ssh junior@10.10.11.25
+â””â”€$ ssh junior@10.10.11.25
 junior@greenhorn:~$ cat user.txt
 ```
 
-## <span style="color: DarkSalmon;"><b># Privilege Escalation — depixelation</b></span>
+## <span style="color: DarkSalmon;"><b># Privilege Escalation â€” depixelation</b></span>
 -----
 
 - in junior's home directory there is a PDF , `Using OpenVAS.pdf` . opening it , there is a root password in it , but it has been "censored" with pixelation . the thing is , pixelation is reversible , because it is a deterministic blur of the original pixels .
@@ -97,7 +97,7 @@ junior@greenhorn:~$ cat user.txt
 - i extract the pixelated image from the PDF (pdfimages / pdftoppm) and then use the `Depix` tool against it . Depix matches the pixelated blocks against a De Bruijn sequence render to reconstruct the original characters , and out comes the root password .
 
 ```
-└─$ python3 depix.py -p pixelated.png -s searchimages/debruijn.png -o output.png
+â””â”€$ python3 depix.py -p pixelated.png -s searchimages/debruijn.png -o output.png
 ```
 
 - with the recovered password i simply `su` to root and read the final flag .
@@ -111,6 +111,6 @@ root@greenhorn:~# cat /root/root.txt
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

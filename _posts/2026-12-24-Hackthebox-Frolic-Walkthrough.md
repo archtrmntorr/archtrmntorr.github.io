@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Frolic Walkthrough"
 description: "Hackthebox Frolic Walkthrough"
-date: 2025-06-29
+date: 2026-12-24 20:44:03 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Frolic,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Frolic]
-└─$ nmap -sC -sV -p- 10.10.10.111 --min-rate=4000
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Frolic]
+â””â”€$ nmap -sC -sV -p- 10.10.10.111 --min-rate=4000
 PORT     STATE SERVICE     VERSION
 22/tcp   open  ssh         OpenSSH 7.2p2 Ubuntu
 139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X
@@ -78,8 +78,8 @@ Nothing here check /asdiSIAJJ0QWE9JAS
 - i crack the zip with `zip2john` + john and the password is literally `password` . inside is an `index.php` that is yet another base64 blob , which decodes into a hex dump that finally gives me a real password .
 
 ```
-└─$ zip2john application.zip > hash.txt
-└─$ john hash.txt --wordlist=/usr/share/wordlists/rockyou.txt 
+â””â”€$ zip2john application.zip > hash.txt
+â””â”€$ john hash.txt --wordlist=/usr/share/wordlists/rockyou.txt 
 password         (application.zip/index.php)
 ```
 
@@ -91,7 +91,7 @@ password         (application.zip/index.php)
 idkwhatispass
 ```
 
-## <span style="color: DarkSalmon;"><b># Foothold — playSMS RCE</b></span>
+## <span style="color: DarkSalmon;"><b># Foothold â€” playSMS RCE</b></span>
 -----
 
 - that gives me a playSMS install and the login `admin:idkwhatispass` . playSMS has a known authenticated RCE in its CSV import feature (template injection in the phonebook upload) . i use the metasploit module for it .
@@ -120,7 +120,7 @@ python3 -c 'import pty; pty.spawn("/bin/bash")'
 
 ![](/assets/img/frolic/20250629173409.png)
 
-## <span style="color: DarkSalmon;"><b># Privilege Escalation — ret2libc</b></span>
+## <span style="color: DarkSalmon;"><b># Privilege Escalation â€” ret2libc</b></span>
 -----
 
 - in `/home/ayush/.binary` there is a SUID binary called `rop` . running it with a long argument crashes it , which means it is vulnerable to a classic buffer overflow . since NX is on , we go the ret2libc route : overflow the buffer , then chain `system()` , an exit address , and a pointer to `/bin/sh` to pop a root shell .
@@ -143,6 +143,6 @@ fb7dce066de571d9991e1d0f66820f55
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

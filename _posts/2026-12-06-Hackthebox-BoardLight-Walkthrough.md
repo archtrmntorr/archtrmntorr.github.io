@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox BoardLight Walkthrough"
 description: "Hackthebox BoardLight Walkthrough"
-date: 2024-05-27
+date: 2026-12-06 21:14:08 +0530
 categories: [Walkthrough]
 tags: [hackthebox,BoardLight,Walkthrough,Linux]
 image :
@@ -172,6 +172,6 @@ $dolibarr_main_db_pass='serverfun2$2023!!'
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>

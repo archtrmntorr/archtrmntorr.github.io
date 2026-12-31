@@ -1,7 +1,7 @@
 ---
 title: "Hackthebox Help Walkthrough"
 description: "Hackthebox Help Walkthrough"
-date: 2025-07-03
+date: 2026-12-28 22:48:14 +0530
 categories: [Walkthrough]
 tags: [hackthebox,Help,Walkthrough,Linux]
 image :
@@ -16,8 +16,8 @@ image :
 - First we start with the nmap scan
 
 ```
-┌──(kali㉿kali)-[~/Desktop/HTB/Help]
-└─$ nmap -sC -sV -p- 10.10.10.121 --min-rate=4000
+â”Œâ”€â”€(kaliã‰¿kali)-[~/Desktop/HTB/Help]
+â””â”€$ nmap -sC -sV -p- 10.10.10.121 --min-rate=4000
 PORT     STATE SERVICE VERSION
 22/tcp   open  ssh     OpenSSH 7.2p2 Ubuntu
 80/tcp   open  http    Apache httpd 2.4.18
@@ -65,7 +65,7 @@ helpme@helpme.com:godhelpmeplz
 
 ![](/assets/img/help/20250702160418.png)
 
-## <span style="color: DarkSalmon;"><b># Foothold — HelpDeskZ upload</b></span>
+## <span style="color: DarkSalmon;"><b># Foothold â€” HelpDeskZ upload</b></span>
 -----
 
 - those credentials get me into the HelpDeskZ app on port `80` . HelpDeskZ `<= 1.0.2` has a well known unauthenticated arbitrary file upload vulnerability . when you submit a ticket with an attachment , the server renames the uploaded file to `md5(filename + time)` but still keeps the original extension logic weak , so a PHP file is stored and we can predict its name based on the upload timestamp .
@@ -77,7 +77,7 @@ helpme@helpme.com:godhelpmeplz
 - i use the public exploit script which uploads a PHP shell and then brute forces the `md5(time)` filename in `/support/uploads/tickets/` to find and trigger it .
 
 ```
-└─$ python exploit.py http://help.htb/support/uploads/tickets/ cmd.php
+â””â”€$ python exploit.py http://help.htb/support/uploads/tickets/ cmd.php
 ```
 
 ![](/assets/img/help/20250703102308.png)
@@ -105,6 +105,6 @@ root
 
 ## <span style="color: DarkSalmon;"><b># Final Thoughts</b></span>
 --------
-I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, I’d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
+I hope this blog continues to be helpful in your learning journey!. If you find this blog helpful, Iâ€™d love to hear your thoughts ; my inbox is always open for feedback. Please excuse any typos, and feel free to point them out so I can correct them. Thanks for understanding and happy learning!. You can contact me on Linkedin and Twitter <br>
 [linkdin](https://www.linkedin.com/in/hitesh-sharma-413862245/) <br>
 [Twitter](https://x.com/Archtrmntor)<br>
